@@ -1,0 +1,6 @@
+services:
+  logreport:
+    image: logreport
+    build:
+      context: .
+      dockerfile: ./Dockerfile
